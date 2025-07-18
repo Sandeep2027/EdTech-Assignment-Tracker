@@ -8,8 +8,8 @@
     "tailwindcss": "^3.4.1"
   },
   "scripts": {
-    "start": "vite",
-    "build": "vite build"
+    "start": "node init && vite",
+    "build": "node init && vite build"
   },
   "devDependencies": {
     "vite": "^4.5.0",
